@@ -1,7 +1,7 @@
 Welcome to the samak wiki!
 Dizziness can have many different causes. In this article, we will try to explain the types of vertigo and mention the possible treatments.
 ## What is dizziness?
-Dizziness accounts for about 5% of daily clinic visits. The patient's history can generally categorize dizziness into one of four categories: dizziness, imbalance, dizziness due to cardiovascular disease, or lightheadedness.
+accounts for about 5% of daily clinic visits. The patient's history can generally categorize dizziness into one of four categories: dizziness, imbalance, dizziness due to cardiovascular disease, or lightheadedness.
 The main causes of vertigo dizziness are a benign proximal condition or BPPV, Meniere's disease, vestibular neuritis and labyrinthitis. Many medications can cause dizziness due to cardiovascular disease, and diet should be evaluated in patients with this type of vertigo.
 Parkinson's disease and diabetic neuropathy should be considered when diagnosing vertigo. Depression, anxiety, and respiratory syndromes, such as coronary heart disease, can cause lightheadedness. Differential diagnosis of vertigo can be made by physical examination tests, including assessment of eye nystagmus, specialized maneuvers, and orthostatic blood pressure testing. Laboratory tests and radiographs play little role in diagnosis. The final diagnosis is not obtained in 20% of cases.
 ## Types of dizziness:
