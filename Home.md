@@ -39,5 +39,4 @@ It is reported that more than 60% of patients with chronic dizziness have anxiet
 Depression and alcohol intoxication has also been shown to be associated with dizziness.
 Respiratory syndrome such as coronary heart disease is another important cause of lightheadedness.
 Patients may experience shortness of breath intermittently, with symptoms such as chest pain, anesthesia, bloating, and stomach pain.
-
-
+https://jahansamak.com/
